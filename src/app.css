@@ -1,0 +1,51 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.module-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  background: #0b0c0e;
+  border-bottom: 1px solid #334155;
+}
+
+.module-nav button {
+  border: 1px solid #475569;
+  border-radius: 0.4rem;
+  padding: 0.55rem 1rem;
+  color: #e2e8f0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.module-nav button.active {
+  color: #fff;
+  background: #334155;
+}
+
+.sorting-app {
+  min-height: calc(100vh - 3.5rem);
+  color: #222;
+  background: #ecf0f3;
+  padding: 1px 12px 24px;
+}
+
+.sorting-app .array-container,
+.sorting-app .controls-container,
+.sorting-app .input-wrapper,
+.sorting-app .info-icon-wrapper {
+  box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+  .sorting-app .controls-container {
+    flex-wrap: wrap;
+  }
+
+  .sorting-app .array-container {
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+}

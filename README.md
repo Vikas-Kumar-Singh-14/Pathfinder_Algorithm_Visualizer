@@ -1,6 +1,6 @@
 # Pathfinding Visualizer
 
-### React + TypeScript + Tailwind
+### React + JavaScript + Tailwind
 
 #### [Deployed app](https://pathfinding-visualizer-nu.vercel.app/)
 
@@ -9,7 +9,7 @@
 ### Get Started From Scratch
 
 ```
-❯ npm create vite@latest pathfinding-visualizer -- --template react-ts
+❯ npm create vite@latest pathfinding-visualizer -- --template react
 ❯ npm install -D tailwindcss postcss autoprefixer
 ❯ npx tailwindcss init -p
 ❯ npm i
